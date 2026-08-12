@@ -1,0 +1,27 @@
+﻿@model Projeto01.Models.outrasoma
+@{
+}
+
+<form asp-controller="Home" asp-action="MediaA" method="post">
+
+    <div class="form-group">
+        <label asp-for="Base1"></label>
+        <input asp-for="Base2" class="form-control" />
+        <span asp-validation-for="Base1" class="text-danger"></span>
+    </div>
+
+
+ 
+
+    <div class="form-group">
+        <label asp-for="Base1"></label>
+        <input asp-for="Base2" class="form-control" />
+        <span asp-validation-for="Base2" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Calcular</button>
+
+</form>
+
+Resultado: @ViewBag.SomaRes
+

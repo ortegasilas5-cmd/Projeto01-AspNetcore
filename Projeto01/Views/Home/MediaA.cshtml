@@ -1,0 +1,30 @@
+﻿@model Projeto01.Models.Media
+@{
+}
+
+<form asp-controller="Home" asp-action="MediaA" method="post">
+
+    <div class="form-group">
+        <label asp-for="Nota1"></label>
+        <input asp-for="Nota1" class="form-control" />
+        <span asp-validation-for="Nota1" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Nota2"></label>
+        <input asp-for="Nota2" class="form-control" />
+        <span asp-validation-for="Nota2" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Nota3"></label>
+        <input asp-for="Nota3" class="form-control" />
+        <span asp-validation-for="Nota3" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Calcular</button>
+
+</form>
+
+Resultado: @ViewBag.MediaRes
+
